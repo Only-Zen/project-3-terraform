@@ -1,0 +1,5 @@
+# Copy to terraform.tfvars or pass with -var-file after editing.
+host_port   = 8080
+environment = "dev"
+
+network_subnet = "10.254.45.0/24"
